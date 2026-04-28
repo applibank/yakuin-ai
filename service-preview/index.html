@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>サービス一覧（プレビュー） - 株式会社アプリバンク</title>
+<meta name="description" content="中小建設業のための3つの事業。AI経営インフラ「建設経営OS」、業界マッチング「Genbaco」、統合最適化メソッドによるコンサルティング。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&family=DM+Serif+Display&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --navy: #1B2A4A;
+  --navy-light: #2C3E5F;
+  --orange: #E8721C;
+  --orange-dark: #C95F12;
+  --ink: #2C2C2C;
+  --sub-text: #6B7280;
+  --bg-white: #FFFFFF;
+  --bg-cream: #F7F7F5;
+  --border: #E5E5E5;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Zen Kaku Gothic New', 'Yu Gothic', sans-serif;
+  color: var(--ink);
+  line-height: 1.7;
+  background: var(--bg-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* === Preview Banner === */
+.preview-banner {
+  background: #FFE4B5;
+  color: #663300;
+  padding: 12px 24px;
+  text-align: center;
+  font-size: 13px;
+  border-bottom: 2px dashed #C95F12;
+  letter-spacing: 0.05em;
+}
+.preview-banner strong { font-weight: 700; }
+
+/* === ヒーロー === */
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  color: white;
+  padding: 100px 24px;
+  text-align: center;
+}
+.hero h1 {
+  font-family: 'BIZ UDGothic', sans-serif;
+  font-weight: 700;
+  font-size: 44px;
+  letter-spacing: 0.04em;
+  margin-bottom: 24px;
+}
+.hero-sub {
+  font-size: 24px;
+  color: var(--orange);
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+.hero-desc {
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 720px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* === リードブロック === */
+.intro {
+  padding: 100px 24px;
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+.section-heading {
+  font-family: 'BIZ UDGothic', sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: var(--navy);
+  letter-spacing: 0.03em;
+  margin-bottom: 24px;
+}
+.intro-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--ink);
+}
+
+/* === サービスカード === */
+.service-card {
+  max-width: 960px;
+  margin: 48px auto;
+  padding: 48px;
+  background: white;
+  border: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 32px;
+}
+.service-card:nth-of-type(even) {
+  background: var(--bg-cream);
+}
+.service-card .icon {
+  font-size: 56px;
+  text-align: center;
+}
+.service-card h2 {
+  font-family: 'BIZ UDGothic', sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+.service-card h2 .subtitle {
+  font-size: 0.6em;
+  color: var(--sub-text);
+  font-weight: 400;
+  display: block;
+  margin-top: 4px;
+  letter-spacing: 0.05em;
+}
+.service-card .tagline {
+  font-size: 18px;
+  color: var(--orange);
+  font-weight: 700;
+  margin: 16px 0 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+}
+.service-card .description {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--ink);
+  margin-bottom: 24px;
+}
+.service-card .features {
+  list-style: none;
+  margin-bottom: 24px;
+}
+.service-card .features li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+.service-card .features li::before {
+  content: "✓ ";
+  color: var(--orange);
+  font-weight: 700;
+  margin-right: 8px;
+}
+.service-card .meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.service-card .badge {
+  background: var(--bg-cream);
+  border: 1px solid var(--border);
+  padding: 6px 12px;
+  font-size: 13px;
+  color: var(--sub-text);
+}
+.service-card .badge.accent {
+  background: var(--navy);
+  color: white;
+  border: none;
+}
+
+/* === CTA === */
+.cta {
+  display: inline-block;
+  padding: 18px 56px;
+  font-family: 'Zen Kaku Gothic New', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  border-radius: 0;
+  transition: opacity 0.2s;
+}
+.cta.primary {
+  background: var(--orange);
+  color: white;
+}
+.cta.primary:hover { opacity: 0.85; }
+.cta.secondary {
+  background: white;
+  color: var(--navy);
+  border: 1px solid var(--navy);
+}
+
+/* === フッターCTA === */
+.footer-cta {
+  background: var(--navy);
+  color: white;
+  padding: 100px 24px;
+  text-align: center;
+}
+.footer-cta h2 {
+  font-family: 'BIZ UDGothic', sans-serif;
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+.footer-cta p {
+  font-size: 16px;
+  margin-bottom: 32px;
+  color: rgba(255, 255, 255, 0.8);
+}
+.cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* === モバイル === */
+@media (max-width: 768px) {
+  .hero h1 { font-size: 34px; }
+  .hero-sub { font-size: 20px; }
+  .service-card {
+    grid-template-columns: 1fr;
+    padding: 32px 24px;
+  }
+  .service-card .icon { text-align: left; }
+  .service-card h2 .subtitle { font-size: 0.7em; }
+  .cta { padding: 16px 32px; font-size: 14px; }
+}
+</style>
+</head>
+<body>
+
+<div class="preview-banner">
+  📋 <strong>プレビュー版</strong> — applibank.com/service/ 公開前モックアップ（noindex設定済）
+</div>
+
+<section class="hero">
+  <h1>サービス一覧</h1>
+  <p class="hero-sub">建設業の経営を、AIと共に。</p>
+  <p class="hero-desc">
+    アプリバンクは、中小建設業のひとり社長・社員ゼロ・人手不足に悩む企業を、
+    AI・仕組み・20年のコンサル知見で強める3つの事業を提供しています。
+  </p>
+</section>
+
+<section class="intro">
+  <h2 class="section-heading">3つの事業と、ひとつの思い。</h2>
+  <p class="intro-text">
+    「AI」「業界プラットフォーム」「20年の建設業コンサル」を、
+    ひとりで肩せず走るオーナー社長と並走していきたい。
+    それが、アプリバンクの思いです。
+  </p>
+</section>
+
+<article class="service-card">
+  <div class="icon">🏢</div>
+  <div class="content">
+    <h2>建設経営OS<span class="subtitle">｜ 中小建設業のAI経営インフラ</span></h2>
+    <p class="tagline">ひとり社長を、チームに変える。</p>
+
+    <p class="description">
+      中小建設業のためのAI経営オペレーティングシステム。
+      事務員.AIと役員.AIの中で、オーナー社長の「現場の手」と「経営の頭」を、
+      AIで担うあたらしい経営インフラを、現在、アプリバンク自身でテスト運用中です。
+    </p>
+
+    <ul class="features">
+      <li><strong>事務員.AI</strong> — 現場の手を、AIで。</li>
+      <li><strong>役員.AI</strong> — 経営の頭を、AIで。</li>
+      <li><strong>アプリバンク自社で使いつづけている</strong>システムを、そのまま提供</li>
+    </ul>
+
+    <div class="meta">
+      <span class="badge accent">2026年6月 ベータ版予定</span>
+      <span class="badge">企画・設計中</span>
+    </div>
+
+    <a class="cta primary" href="/contact/">詳細をご相談ください →</a>
+  </div>
+</article>
+
+<article class="service-card">
+  <div class="icon">🛠</div>
+  <div class="content">
+    <h2>建設会社マッチングサービス<span class="subtitle">｜ Genbaco（ゲンバコ）</span></h2>
+    <p class="tagline">現場を知る人が、現場を、つなぐ。</p>
+
+    <p class="description">
+      建設業に特化した審査制の協力会社マッチングプラットフォーム。
+      CraftBankを継承し、現場と現場をつなぐ業界インフラへと進化しています。
+    </p>
+
+    <ul class="features">
+      <li>29専門工種 × 47都道府県で検索可能</li>
+      <li>審査済企業のみ掲載（建設業許可・実績確認済）</li>
+      <li>取引後の相互評価で品質向上</li>
+    </ul>
+
+    <div class="meta">
+      <span class="badge accent">2026年4月 ソフトローンチ予定</span>
+    </div>
+  </div>
+</article>
+
+<article class="service-card">
+  <div class="icon">💼</div>
+  <div class="content">
+    <h2>経営コンサルティング<span class="subtitle">｜ 統合最適化メソッド</span></h2>
+    <p class="tagline">統合最適化メソッドで、即日整理。</p>
+
+    <p class="description">
+      建設業20年のコンサル経験と大手ゼネコンでの実務経験をもとに、
+      「人材育成 × DX推進 × 収益改善」の三位一体で課題を即日整理。
+      伴走型のプロフェッショナルコンサルティング。
+    </p>
+
+    <ul class="features">
+      <li>経営戦略・生き残り戦略コンサルティング</li>
+      <li>業務プロセス・人材・財務・調達戦略</li>
+      <li>2024年問題・BIM・IoT・スポットコンサル</li>
+    </ul>
+
+    <div class="meta">
+      <span class="badge">初回無料相談あり</span>
+    </div>
+
+    <a class="cta primary" href="/consulting-service/">詳しく見る →</a>
+  </div>
+</article>
+
+<section class="footer-cta">
+  <h2>中小建設業の経営を、見える化したい。</h2>
+  <p>まずは無料相談や資料ダウンロードから、アプリバンクの提供価値をご診断いただけます。</p>
+  <div class="cta-buttons">
+    <a class="cta primary" href="/contact/">無料相談予約</a>
+    <a class="cta secondary" href="/download/">資料ダウンロード</a>
+    <a class="cta secondary" href="/cases/">事例集を見る</a>
+  </div>
+</section>
+
+</body>
+</html>
